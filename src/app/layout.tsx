@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { PageMotion } from "@/components/layout/PageMotion";
 import "./globals.css";
+import { SmoothScroll } from "@/components/SmoothScroll";
 
 const serif = Bodoni_Moda({ subsets: ["latin"], style: ["normal", "italic"], variable: "--font-serif-face", display: "swap" });
 const sans = Jost({ subsets: ["latin"], variable: "--font-sans-face", display: "swap" });
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: boot }} />
       </head>
       <body>
+        <SmoothScroll />
         <a href="#main" className="caps fixed top-3 left-3 z-[90] -translate-y-24 bg-gold px-5 py-3 text-obsidian focus:translate-y-0">Skip to content</a>
         <Header />
         <main id="main"><PageMotion>{children}</PageMotion></main>
